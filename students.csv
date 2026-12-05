@@ -1,0 +1,11 @@
+Student_Name,Age,Gender,Marks,Attendance,Department
+Arun,20,Male,85,90,CSE
+Priya,21,Female,90,95,IT
+Kavin,20,M,75,80,CSE
+Divya,,Female,88,92,IT
+Arun,20,Male,85,90,CSE
+Rahul,22,Male,,85,ECE
+Sneha,21,F,95,98,CSE
+Ravi,20,Male,70,75,ece
+Anu,21,Female,82,,IT
+Vijay,twenty,Male,78,88,CSE
