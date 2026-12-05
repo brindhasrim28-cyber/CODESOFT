@@ -1,2 +1,2 @@
-# CODESOFT
+# CODSOFT
 Python Programming internship tasks
